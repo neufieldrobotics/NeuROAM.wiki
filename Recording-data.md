@@ -1,7 +1,7 @@
 # Checklist 
 
 ## Payload
-While payload is off
+While payload is off \
 **Ensure**:
 - No major visible physical damage 
 - No loose or unmounted objects inside or outside the payload 
@@ -9,14 +9,14 @@ While payload is off
 - Batteries are adequately charged (Preferably taken and placed directly into payload from charger)
 - Wire's are all connected to a port, no loose wires inside the payload anywhere
 
-Turning on payload
+Turning on payload \
 **Ensure**: 
 - Make sure battery board gives both green and blue lights
 - Fans on the jetson turn on 
 - No sounds such as a pop or whine, no smoke, no burning smell that indicate improper function, shorts, or damaged components 
 - Orange box is turned on 
 
-Payload is live
+Payload is live \
 **Ensure**:
 - Payload is connected to NEUFRL-mesh network (payload number corresponds to an hostname address)
 - Inside NeuRoam folder that ros is sourced
