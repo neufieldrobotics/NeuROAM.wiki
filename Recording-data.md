@@ -1,5 +1,7 @@
+# Checklist 
 
-Topics to record - 
+
+# Topics to record 
 /parameter_events
 /rosout
 /ouster/os_driver/transition_event
