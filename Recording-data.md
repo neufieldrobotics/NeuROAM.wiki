@@ -24,6 +24,7 @@ Payload is live \
 - Run ros2 topic hz ______ , cameras should be at 20 hz, imu is 200 hz, and the ouster is 10 hz
 - The jetson's have adequate GB's available on their drive to record on the duration of their mission
 - Jetson's cpu is not being overworked either idle or when recording topics (50-60% utilization is expected, if above 90% that is a problem)
+- no other program or script is running beside the data collection
 
 
 
