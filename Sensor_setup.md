@@ -8,9 +8,9 @@ We connect the 5V output from the USB to the 5V input of the IMU. The ground lin
 
 Inside vectornav.yaml, change:
 
--baud rate: 921600
--asyncMode: 2
--rateDivsor: 4
+- baud rate: 921600
+- asyncMode: 2
+- rateDivsor: 4
 
 ## Ouster Lidar
 ### 🔄 Update & Discovering the Sensor
