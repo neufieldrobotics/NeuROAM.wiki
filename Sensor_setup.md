@@ -6,6 +6,12 @@ We are using [VN-100 mdoule](https://www.navtechgps.com/wp-content/uploads/asset
 Hardware Setup - 
 We connect the 5V output from the USB to the 5V input of the IMU. The ground lines are all connected together, including a branch to the GPS ground. The RX and TX lines between the IMU and GPS are connected. Additionally, the GPS PPS (Pulse Per Second) signal is connected to the IMU’s TimeSyncIn input. TimeSyncOut is disconnected.  
 
+Inside vectornav.yaml, change:
+
+-baud rate: 921600
+-asyncMode: 2
+-rateDivsor: 4
+
 ## Ouster Lidar
 ### 🔄 Update & Discovering the Sensor
 
