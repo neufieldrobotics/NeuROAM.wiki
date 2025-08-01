@@ -4,6 +4,9 @@ We also have two orange boxes (a custom waterproof electronics setup) that serve
 
 Below is useful information for logging into them.
 
+All payload usernames are `neuroam`.
+
+
 | Payload Name | Hostname        | Mesh Network IP | Radio IP (on the device) |
 | ------------ | --------------- | --------------- | ------------------------ |
 | Payload 0    | payload0        | 10.19.30.100    | 10.223.20.201            |
